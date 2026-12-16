@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 790" width="1240" height="790" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker>
+<marker id="sub" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff" stroke="#777777"/></marker>
+<style>.name{font-size:14px;font-weight:bold;fill:#222222} .example{font-size:11.5px;font-style:italic;fill:#777777}
+.edge{font-size:12.5px;font-weight:bold} .note{font-size:11.5px;fill:#777777} .legend{font-size:12px;fill:#222222}</style>
+</defs>
+<rect width="1240" height="790" fill="#ffffff"/>
+<polyline points="500,218 229,119" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="369" y="159" text-anchor="start" class="edge" fill="#CFA500">usedIn</text>
+<polyline points="452,90 249,90" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="350" y="83" text-anchor="middle" class="edge" fill="#CFA500">assessedIn</text>
+<polyline points="150,119 150,211" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="160" y="169" text-anchor="start" class="edge" fill="#CFA500">hasStudyArea</text>
+<polyline points="560,218 560,119" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="570" y="172" text-anchor="start" class="edge" fill="#CFA500">measures</text>
+<polyline points="429,371 538,262" fill="none" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#sub)"/>
+<text x="474" y="311" text-anchor="end" class="edge" fill="#777777">subClassOf</text>
+<polyline points="732,371 589,262" fill="none" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#sub)"/>
+<text x="669" y="309" text-anchor="start" class="edge" fill="#777777">subClassOf</text>
+<polyline points="400,429 400,531" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="410" y="484" text-anchor="start" class="edge" fill="#CFA500">hasRule</text>
+<polyline points="297,560 209,560" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="253" y="553" text-anchor="middle" class="edge" fill="#CFA500">resultsIn</text>
+<polyline points="110,681 110,589" fill="none" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#sub)"/>
+<text x="120" y="639" text-anchor="start" class="edge" fill="#777777">subClassOf</text>
+<polyline points="503,546 648,545" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="576" y="539" text-anchor="middle" class="edge" fill="#CFA500">hasCondition</text>
+<polyline points="503,574 648,575" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="576" y="567" text-anchor="middle" class="edge" fill="#CFA500">hasPreCondition</text>
+<polyline points="770,681 770,589" fill="none" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#sub)"/>
+<text x="780" y="639" text-anchor="start" class="edge" fill="#777777">subClassOf</text>
+<polyline points="770,531 770,429" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="780" y="484" text-anchor="start" class="edge" fill="#CFA500">testsMetric</text>
+<polyline points="655,240 1008,240" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="831" y="233" text-anchor="middle" class="edge" fill="#CFA500">om:hasValue</text>
+<polyline points="859,710 1110,710 1110,269" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1100" y="494" text-anchor="end" class="edge" fill="#CFA500">lowerBound · upperBound</text>
+<polyline points="1110,211 1110,119" fill="none" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1100" y="169" text-anchor="end" class="edge" fill="#CFA500">om:hasUnit</text>
+<rect x="57" y="67" width="185" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="71" cy="83" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="158" y="88" text-anchor="middle" class="name">EvaluationMethod</text>
+<text x="150" y="105" text-anchor="middle" class="example">a paper, e.g. San José</text>
+<rect x="91" y="217" width="117" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="105" cy="233" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="158" y="238" text-anchor="middle" class="name">StudyArea</text>
+<text x="150" y="255" text-anchor="middle" class="example">San Jose</text>
+<rect x="458" y="67" width="203" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="472" cy="83" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="568" y="88" text-anchor="middle" class="name">EvaluationCriterion</text>
+<text x="560" y="105" text-anchor="middle" class="example">LevelOfTrafficStress</text>
+<rect x="471" y="224" width="178" height="32" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="485" cy="240" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="568" y="245" text-anchor="middle" class="name">EvaluationMetric</text>
+<rect x="268" y="377" width="264" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="282" cy="393" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="408" y="398" text-anchor="middle" class="name">CompositeMetric</text>
+<text x="400" y="415" text-anchor="middle" class="example">LTS metric, e.g. BikeLaneLTSMetric</text>
+<rect x="604" y="377" width="332" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="618" cy="393" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="778" y="398" text-anchor="middle" class="name">InfrastructuralMetric · ModeMetric</text>
+<text x="770" y="415" text-anchor="middle" class="example">e.g. SpeedLimit, NumberOfLanes</text>
+<rect x="303" y="537" width="195" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="317" cy="553" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="408" y="558" text-anchor="middle" class="name">ClassificationRule</text>
+<text x="400" y="575" text-anchor="middle" class="example">e.g. rule-002</text>
+<rect x="17" y="537" width="185" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="31" cy="553" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="118" y="558" text-anchor="middle" class="name">RuleOutcome</text>
+<text x="110" y="575" text-anchor="middle" class="example">NoEffect, UnknownLevel</text>
+<rect x="8" y="687" width="203" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="22" cy="703" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="118" y="708" text-anchor="middle" class="name">ClassificationLevel</text>
+<text x="110" y="725" text-anchor="middle" class="example">LTS1 … LTS4</text>
+<text x="222" y="714" text-anchor="start" class="note">+ skos:notation</text>
+<rect x="654" y="537" width="231" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="668" cy="553" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="778" y="558" text-anchor="middle" class="name">Condition</text>
+<text x="770" y="575" text-anchor="middle" class="example">RoadSectionType = &quot;bike lane&quot;</text>
+<text x="896" y="564" text-anchor="start" class="note">+ requiredValue</text>
+<rect x="687" y="687" width="165" height="46" rx="8" fill="#FFF8DC" stroke="#CFA500" stroke-width="1.6"/>
+<circle cx="701" cy="703" r="5" fill="#CFA500" stroke="#CFA500" stroke-width="1.5"/>
+<text x="778" y="708" text-anchor="middle" class="name">Threshold</text>
+<text x="770" y="725" text-anchor="middle" class="example">SpeedLimit ≤ 25 mph</text>
+<text x="677" y="714" text-anchor="end" class="note">+ comparator</text>
+<rect x="1014" y="217" width="192" height="46" rx="8" fill="#ffffff" stroke="#777777" stroke-width="1.6"/>
+<circle cx="1028" cy="233" r="5" fill="#ffffff" stroke="#777777" stroke-width="1.5"/>
+<text x="1118" y="238" text-anchor="middle" class="name">om:Measure</text>
+<text x="1110" y="255" text-anchor="middle" class="example">om:hasNumericalValue 25</text>
+<rect x="1017" y="67" width="185" height="46" rx="8" fill="#ffffff" stroke="#777777" stroke-width="1.6"/>
+<circle cx="1031" cy="83" r="5" fill="#ffffff" stroke="#777777" stroke-width="1.5"/>
+<text x="1118" y="88" text-anchor="middle" class="name">om:Unit</text>
+<text x="1110" y="105" text-anchor="middle" class="example">om:mile-StatutePerHour</text>
+<g transform="translate(250,762)">
+<rect x="0" y="-11" width="22" height="16" rx="4" fill="#FFF8DC" stroke="#CFA500"/><text x="30" y="2" class="legend">VeloNEMO class</text>
+<rect x="150" y="-11" width="22" height="16" rx="4" fill="#ffffff" stroke="#777777"/><text x="180" y="2" class="legend">OM class (units)</text>
+<line x1="320" y1="-3" x2="360" y2="-3" stroke="#222222" stroke-width="1.6" marker-end="url(#arrow)"/><text x="368" y="2" class="legend">property</text>
+<line x1="450" y1="-3" x2="490" y2="-3" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#sub)"/><text x="498" y="2" class="legend">subClassOf</text>
+<text x="600" y="2" class="legend" fill="#777777">italics: example · +: data property</text>
+</g>
+</svg>

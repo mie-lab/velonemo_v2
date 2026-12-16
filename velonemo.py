@@ -63,7 +63,7 @@ for _p in sorted(set(_g.subjects(RDF.type, OWL.ObjectProperty)) |
 
 # ---- property grounding -----------------
 # The OWL was reconciled to this namespace + property set on 2026-07-03.
-PREFIX_NEMO = "http://www.ebikecityevaluationtool.com/ontology/nemo#"
+PREFIX_NEMO = "http://www.velonemo.com/ontology/nemo#"
 PREFIX_OM = "http://www.ontology-of-units-of-measure.org/resource/om-2/"
 _RDF = "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 _RDFS = "http://www.w3.org/2000/01/rdf-schema#"

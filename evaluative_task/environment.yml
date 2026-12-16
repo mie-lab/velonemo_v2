@@ -1,0 +1,16 @@
+name: velonemo_v2
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.14
+  - geopandas
+  - numpy
+  - pandas
+  - openpyxl
+  - rdflib
+  - sparqlwrapper
+  - ipykernel
+  - pip
+  - pip:
+      - pyalex

@@ -294,3 +294,13 @@ a silent flag that would surface any new one.
 **Known quirk, accepted for now.** The spreadsheet's `unit` column mixes the counted entity with
 the dimensional unit (e.g. `rightTurn,route`); validation does not force-match it, and a proper
 controlled vocabulary for units is a v2 population-time item.
+
+**D-034 · Project-neutral namespace (2026-12-16).** The ontology namespace was tied to one
+project (`http://www.ebikecityevaluationtool.com/ontology/nemo#`). It is now
+`http://www.velonemo.com/ontology/nemo#` (instances: `…/ontology/nemo/metrics/`), so the ontology
+can be reused across projects. Local names are unchanged; only the prefix moved. Rewritten in one
+go: `context/metrics.nq`, `ontology/nemo_onto_2/3/4.rdf`, `velonemo.py`,
+`evaluative_task/queries.rq`, `docs/project_understanding.md`. Left as records: `_archive/` folders
+and the paper's own text (`context/_v1_paper.txt`, `step2/parsed/`). `nemo_onto_4.rdf` (v3.0.0)
+states the old namespace in its header, so the paper's published IRIs can be mapped by swapping
+the prefix.

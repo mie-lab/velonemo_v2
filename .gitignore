@@ -7,3 +7,20 @@ __pycache__/
 
 # Jupyter checkpoints (if you ever use notebooks)
 .ipynb_checkpoints/
+
+# Secrets — never commit real keys (ship config.example.toml instead)
+config.toml
+gemini_api_key.txt
+
+# Corpus artifacts (size + copyright): keep out of git
+corpus/*.jsonl
+corpus/**/*.jsonl
+context/
+step1/**/*.pdf
+step2/**/*.pdf
+
+# Evaluation embedding cache (derived; regenerated via Gemini)
+evaluation/_embeddings.json
+
+# Backup files (ontology / KG / spreadsheet snapshots)
+*.bak
