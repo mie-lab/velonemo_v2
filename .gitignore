@@ -16,6 +16,7 @@ gemini_api_key.txt
 corpus/*.jsonl
 corpus/**/*.jsonl
 context/
+_archive/
 step1/**/*.pdf
 step2/**/*.pdf
 
